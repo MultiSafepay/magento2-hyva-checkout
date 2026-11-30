@@ -6,7 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [3.0.2] - 2026-11-30
+## [3.1.0] - 2026-11-30
+### Added
+- PLGMAG2V2-912: Add option to show no icon
+
 ### Changed
 - HYVA-46: Use the ApiToken controller from the Core module instead of a module-specific one (requires `multisafepay/magento2-core` ^3.19)
 - DAVAMS-1065: Upgrade Billink payment icon

@@ -15,5 +15,5 @@ namespace MultiSafepay\HyvaCheckout\Util;
 
 class VersionUtil
 {
-    public const VERSION = '3.0.2';
+    public const VERSION = '3.1.0';
 }
