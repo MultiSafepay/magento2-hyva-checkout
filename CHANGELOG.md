@@ -6,6 +6,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.0.2] - 2026-11-30
+### Changed
+- HYVA-46: Use the ApiToken controller from the Core module instead of a module-specific one (requires `multisafepay/magento2-core` ^3.19)
+- DAVAMS-1065: Upgrade Billink payment icon
+
+### Fixed
+- HYVA-49: Fixed an issue where the preselected payment method created a duplicated `quote_payment` row per quote, thanks to @lbajsarowicz
+
+### Removed
+- HYVA-46: Removed the `multisafepay_hyva/hyvaCheckout/apiToken` controller and its frontend route
+
 ## [3.0.1] - 2026-03-26
 ### Fixed
 - HYVA-44: Fixed an issue where the payment component would show an error after the API Token expired
